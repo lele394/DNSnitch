@@ -1,0 +1,108 @@
+2025-11-25 12:58:59,131 - [DNS] Request: [127.0.0.1:51993] (udp) / 'google2.com.' (A)
+2025-11-25 12:58:59,132 - [DNS] Reply: [127.0.0.1:51993] (udp) / 'google2.com.' (A) / NXDOMAIN
+2025-11-25 12:59:03,032 - [DNS] Request: [127.0.0.1:44120] (udp) / 'google2.com.' (A)
+2025-11-25 12:59:03,032 - [DNS] Reply: [127.0.0.1:44120] (udp) / 'google2.com.' (A) / NXDOMAIN
+2025-11-25 12:59:06,306 - [DNS] Request: [127.0.0.1:56407] (udp) / 'google.com.' (A)
+2025-11-25 12:59:06,307 - [DNS] Reply: [127.0.0.1:56407] (udp) / 'google.com.' (A) / RRs: A
+2025-11-25 13:03:44,221 - [DNS] Request: [127.0.0.1:55791] (udp) / 'google.com.' (A)
+2025-11-25 13:03:44,224 - [DNS] Reply: [127.0.0.1:55791] (udp) / 'google.com.' (A) / RRs: A
+2025-11-25 14:17:21,635 - [DNS] Request: [127.0.0.1:45880] (udp) / 'google.com.' (A)
+2025-11-25 14:17:21,639 - [DNS] Reply: [127.0.0.1:45880] (udp) / 'google.com.' (A) / RRs: A
+2025-11-25 14:18:05,044 - [DNS] Request: [127.0.0.1:58349] (udp) / 'nebuleo.org.' (A)
+2025-11-25 14:18:05,044 - [DNS] Reply: [127.0.0.1:58349] (udp) / 'nebuleo.org.' (A) / NXDOMAIN
+2025-11-25 14:22:34,665 - [DNS] Request: [127.0.0.1:54346] (udp) / 'nebuleo.org.' (A)
+2025-11-25 14:22:34,665 - [DNS] Reply: [127.0.0.1:54346] (udp) / 'nebuleo.org.' (A) / NXDOMAIN
+2025-11-25 14:22:41,536 - [DNS] Request: [127.0.0.1:43660] (udp) / 'nebule2o.org.' (A)
+2025-11-25 14:22:41,536 - [DNS] Reply: [127.0.0.1:43660] (udp) / 'nebule2o.org.' (A) / NXDOMAIN
+2025-11-25 14:22:46,982 - [DNS] Request: [127.0.0.1:40954] (udp) / 'nebule2Z.org.' (A)
+2025-11-25 14:22:46,982 - [DNS] Reply: [127.0.0.1:40954] (udp) / 'nebule2Z.org.' (A) / NXDOMAIN
+2025-11-25 14:25:01,616 - [DNS] Request: [127.0.0.1:50282] (udp) / 'nebule2Z.org.' (A)
+2025-11-25 14:25:01,617 - [DNS] Reply: [127.0.0.1:50282] (udp) / 'nebule2Z.org.' (A) / NXDOMAIN
+2025-11-25 14:25:25,883 - [DNS] Request: [127.0.0.1:50865] (udp) / 'nebule2Z.org.' (A)
+2025-11-25 14:25:25,883 - [DNS] Reply: [127.0.0.1:50865] (udp) / 'nebule2Z.org.' (A) / NXDOMAIN
+2025-11-25 14:25:28,726 - [DNS] Request: [127.0.0.1:56591] (udp) / 'nebule2Z.org.' (A)
+2025-11-25 14:25:28,727 - [DNS] Reply: [127.0.0.1:56591] (udp) / 'nebule2Z.org.' (A) / NXDOMAIN
+2025-11-25 14:30:27,533 - [DNS] Request: [127.0.0.1:53638] (udp) / 'nebule2Z.org.' (A)
+2025-11-25 14:30:27,534 - [DNS] Reply: [127.0.0.1:53638] (udp) / 'nebule2Z.org.' (A) / NXDOMAIN
+2025-11-25 14:32:06,901 - [DNS] Request: [127.0.0.1:50906] (udp) / 'nebule2Zea.org.' (A)
+2025-11-25 14:32:06,901 - [DNS] Reply: [127.0.0.1:50906] (udp) / 'nebule2Zea.org.' (A) / NXDOMAIN
+2025-11-25 14:42:38,348 - [DNS] Request: [127.0.0.1:33657] (udp) / 'nebule2Zeazea.org.' (A)
+2025-11-25 14:42:38,348 - [DNS] Reply: [127.0.0.1:33657] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+2025-11-25 14:43:58,885 - [DNS] Request: [127.0.0.1:52624] (udp) / 'nebule2Zeazea.org.' (A)
+2025-11-25 14:43:58,937 - [DNS] Reply: [127.0.0.1:52624] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+15:00:39 - Request: [127.0.0.1:50796] (udp) / 'nebule2Zeazea.org.' (A)
+15:00:44 - Request: [127.0.0.1:33358] (udp) / 'nebule2Zeazea.org.' (A)
+15:00:49 - Request: [127.0.0.1:40608] (udp) / 'nebule2Zeazea.org.' (A)
+15:00:59 - Reply: [127.0.0.1:50796] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+15:01:12 - Request: [127.0.0.1:55957] (udp) / 'nebule2Zeazea.org.' (A)
+15:01:17 - Request: [127.0.0.1:54432] (udp) / 'nebule2Zeazea.org.' (A)
+15:01:22 - Request: [127.0.0.1:47496] (udp) / 'nebule2Zeazea.org.' (A)
+15:01:46 - Reply: [127.0.0.1:55957] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+15:03:50 - Request: [127.0.0.1:40657] (udp) / 'nebule2Zeazea.org.' (A)
+15:03:50 - Reply: [127.0.0.1:40657] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+15:04:47 - Request: [127.0.0.1:59691] (udp) / 'nebule2Zeazea.org.' (A)
+15:04:47 - Reply: [127.0.0.1:59691] (udp) / 'nebule2Zeazea.org.' (A) / NXDOMAIN
+15:05:08 - Request: [127.0.0.1:39988] (udp) / 'nebuleo.org.' (A)
+15:05:08 - Reply: [127.0.0.1:39988] (udp) / 'nebuleo.org.' (A) / NXDOMAIN
+15:05:59 - Request: [127.0.0.1:60009] (udp) / 'nebule2o.org.' (A)
+15:05:59 - Reply: [127.0.0.1:60009] (udp) / 'nebule2o.org.' (A) / NXDOMAIN
+15:06:39 - Request: [127.0.0.1:52201] (udp) / 'nebule2o.org.' (A)
+15:06:39 - Reply: [127.0.0.1:52201] (udp) / 'nebule2o.org.' (A) / NXDOMAIN
+15:06:42 - Request: [127.0.0.1:55111] (udp) / 'nebuleo.org.' (A)
+15:06:42 - Reply: [127.0.0.1:55111] (udp) / 'nebuleo.org.' (A) / RRs: A
+15:12:33 - Request: [127.0.0.1:40243] (udp) / 'nebuleo.org.' (A)
+15:12:33 - Reply: [127.0.0.1:40243] (udp) / 'nebuleo.org.' (A) / NXDOMAIN
+15:23:29 - Request: [127.0.0.1:50435] (udp) / 'nebuleo.org.' (A)
+15:23:29 - Reply: [127.0.0.1:50435] (udp) / 'nebuleo.org.' (A) / RRs: A
+15:23:32 - Request: [127.0.0.1:50997] (udp) / 'nebuleosqdqzd.org.' (A)
+15:23:32 - Reply: [127.0.0.1:50997] (udp) / 'nebuleosqdqzd.org.' (A) / NXDOMAIN
+15:23:44 - Request: [127.0.0.1:33439] (udp) / 'nebuleosqdq.org.' (A)
+15:23:44 - Reply: [127.0.0.1:33439] (udp) / 'nebuleosqdq.org.' (A) / NXDOMAIN
+15:40:02 - Request: [127.0.0.1:54780] (udp) / 'nebuleosqd.org.' (A)
+15:40:02 - Reply: [127.0.0.1:54780] (udp) / 'nebuleosqd.org.' (A) / NXDOMAIN
+15:45:31 - Request: [127.0.0.1:41563] (udp) / 'nebuleosqd.org.' (A)
+15:45:31 - Reply: [127.0.0.1:41563] (udp) / 'nebuleosqd.org.' (A) / NXDOMAIN
+15:45:33 - Request: [127.0.0.1:45246] (udp) / 'nebuleosqdae.org.' (A)
+15:45:33 - Reply: [127.0.0.1:45246] (udp) / 'nebuleosqdae.org.' (A) / NXDOMAIN
+15:45:38 - Request: [127.0.0.1:35030] (udp) / 'nebuleosqdae2.org.' (A)
+15:45:38 - Reply: [127.0.0.1:35030] (udp) / 'nebuleosqdae2.org.' (A) / NXDOMAIN
+15:47:42 - Request: [127.0.0.1:46555] (udp) / 'nebuleosqdae2a.org.' (A)
+15:47:42 - Reply: [127.0.0.1:46555] (udp) / 'nebuleosqdae2a.org.' (A) / NXDOMAIN
+15:47:44 - Request: [127.0.0.1:56802] (udp) / 'nebuleosqdae2az.org.' (A)
+15:47:44 - Reply: [127.0.0.1:56802] (udp) / 'nebuleosqdae2az.org.' (A) / NXDOMAIN
+15:47:47 - Request: [127.0.0.1:58968] (udp) / 'nebuleosqdae2ae.org.' (A)
+15:47:47 - Reply: [127.0.0.1:58968] (udp) / 'nebuleosqdae2ae.org.' (A) / NXDOMAIN
+15:49:40 - Request: [127.0.0.1:55057] (udp) / 'nebuleosqdae2aqse.org.' (A)
+15:49:40 - Reply: [127.0.0.1:55057] (udp) / 'nebuleosqdae2aqse.org.' (A) / NXDOMAIN
+15:50:15 - Request: [127.0.0.1:37048] (udp) / 'nebuleosqdae2apse.org.' (A)
+15:50:15 - Reply: [127.0.0.1:37048] (udp) / 'nebuleosqdae2apse.org.' (A) / NXDOMAIN
+15:51:44 - Request: [127.0.0.1:46098] (udp) / 'nebuleosqdae2apse.org.' (A)
+15:51:44 - Reply: [127.0.0.1:46098] (udp) / 'nebuleosqdae2apse.org.' (A) / NXDOMAIN
+15:51:47 - Request: [127.0.0.1:36260] (udp) / 'nebuleosqdae2ape.org.' (A)
+15:51:47 - Reply: [127.0.0.1:36260] (udp) / 'nebuleosqdae2ape.org.' (A) / NXDOMAIN
+15:51:49 - Request: [127.0.0.1:47337] (udp) / 'nebuleosqdae2ap.org.' (A)
+15:51:49 - Reply: [127.0.0.1:47337] (udp) / 'nebuleosqdae2ap.org.' (A) / NXDOMAIN
+16:53:04 - Request: [127.0.0.1:51717] (udp) / 'nebuleosqdae2ap.org.' (A)
+16:53:04 - Reply: [127.0.0.1:51717] (udp) / 'nebuleosqdae2ap.org.' (A) / NXDOMAIN
+16:58:36 - Request: [127.0.0.1:43390] (udp) / 'nebuleosqdae2ap.org.' (A)
+16:58:36 - Reply: [127.0.0.1:43390] (udp) / 'nebuleosqdae2ap.org.' (A) / NXDOMAIN
+16:58:58 - Request: [127.0.0.1:47122] (udp) / 'google.com.' (A)
+16:58:58 - Reply: [127.0.0.1:47122] (udp) / 'google.com.' (A) / NXDOMAIN
+17:07:23 - Request: [127.0.0.1:47057] (udp) / 'google2.com.' (A)
+17:07:23 - Reply: [127.0.0.1:47057] (udp) / 'google2.com.' (A) / NXDOMAIN
+17:17:39 - Request: [127.0.0.1:46739] (udp) / 'loc.com.' (A)
+17:17:39 - Reply: [127.0.0.1:46739] (udp) / 'loc.com.' (A) / RRs: CNAME
+17:18:15 - Request: [127.0.0.1:46914] (udp) / 'loc.com.' (A)
+17:18:15 - Reply: [127.0.0.1:46914] (udp) / 'loc.com.' (A) / NXDOMAIN
+17:41:01 - Request: [127.0.0.1:57332] (udp) / 'loc.com.' (A)
+17:41:01 - Reply: [127.0.0.1:57332] (udp) / 'loc.com.' (A) / RRs: A
+17:41:27 - Request: [127.0.0.1:40445] (udp) / 'nebuleosqdae2ap.org.' (A)
+17:41:27 - Reply: [127.0.0.1:40445] (udp) / 'nebuleosqdae2ap.org.' (A) / NXDOMAIN
+17:41:38 - Request: [127.0.0.1:49521] (udp) / 'nebuleosqdae2ap.org.' (A)
+17:41:38 - Reply: [127.0.0.1:49521] (udp) / 'nebuleosqdae2ap.org.' (A) / NXDOMAIN
+17:42:15 - Request: [127.0.0.1:42424] (udp) / 'github.com.' (A)
+17:42:15 - Reply: [127.0.0.1:42424] (udp) / 'github.com.' (A) / RRs: A
+17:42:51 - Request: [127.0.0.1:42640] (udp) / 'arxiv.org.' (A)
+17:42:51 - Reply: [127.0.0.1:42640] (udp) / 'arxiv.org.' (A) / NXDOMAIN
+17:43:13 - Request: [127.0.0.1:60016] (udp) / 'arxiv.org.' (A)
+17:43:13 - Reply: [127.0.0.1:60016] (udp) / 'arxiv.org.' (A) / NXDOMAIN
